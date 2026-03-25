@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AIWork - 灵活的定价方案，满足不同用户需求">
+  <title>定价方案 | AIWork</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">AIWork</a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav.home">首页</a></li>
+        <li><a href="tools.html" data-i18n="nav.tools">AI工具</a></li>
+        <li><a href="pricing.html" class="active" data-i18n="nav.pricing">定价</a></li>
+        <li><a href="about.html" data-i18n="nav.about">关于我们</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">联系我们</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <select id="langSwitcher" class="lang-select">
+          <!-- Languages will be populated by JavaScript -->
+        </select>
+      </div>
+      <div class="mobile-menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1 data-i18n="pricing.title">灵活定价方案</h1>
+      <p data-i18n="pricing.subtitle">选择最适合您的方案，开启AI赋能之旅</p>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="pricing">
+    <div class="container">
+      <div class="pricing-grid">
+        <!-- Free Plan -->
+        <div class="pricing-card">
+          <h3>🌱 <span data-i18n="pricing.plans.free.name">免费版</span></h3>
+          <div class="pricing-amount"><span class="price-value" data-price="0">¥0</span></div>
+          <p class="pricing-period" data-i18n="pricing.plans.free.period">永久免费</p>
+          <ul class="pricing-features">
+            <li>5款基础AI工具</li>
+            <li>每月100次API调用</li>
+            <li>标准客服支持</li>
+            <li>社区论坛访问</li>
+            <li>基础文档资源</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary" style="width: 100%;" data-i18n="pricing.plans.free.button">免费开始</a>
+        </div>
+
+        <!-- Pro Plan -->
+        <div class="pricing-card featured">
+          <h3>⭐ <span data-i18n="pricing.plans.pro.name">专业版</span></h3>
+          <div class="pricing-amount"><span class="price-value" data-price="14">$14</span><span data-i18n="common.perMonth">/月</span></div>
+          <p class="pricing-period" data-i18n="pricing.plans.pro.period">适合个人用户</p>
+          <ul class="pricing-features">
+            <li>全部50+款AI工具</li>
+            <li>每月10,000次API调用</li>
+            <li>优先客服支持</li>
+            <li>高级工具功能</li>
+            <li>优先更新体验</li>
+            <li>技术文档全访问</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary" style="width: 100%;" data-i18n="pricing.plans.pro.button">立即升级</a>
+        </div>
+
+        <!-- Enterprise Plan -->
+        <div class="pricing-card">
+          <h3>🏢 <span data-i18n="pricing.plans.enterprise.name">企业版</span></h3>
+          <div class="pricing-amount"><span class="price-value" data-price="69">$69</span><span data-i18n="common.perMonth">/月</span></div>
+          <p class="pricing-period" data-i18n="pricing.plans.enterprise.period">适合团队/企业</p>
+          <ul class="pricing-features">
+            <li>全部50+款AI工具</li>
+            <li>无限API调用</li>
+            <li>7×24专属客服</li>
+            <li>自定义工具集成</li>
+            <li>团队协作功能</li>
+            <li>优先技术支持</li>
+            <li>定制化解决方案</li>
+          </ul>
+          <a href="contact.html" class="btn btn-secondary" style="width: 100%;" data-i18n="pricing.plans.enterprise.button">联系销售</a>
+        </div>
+      </div>
+
+      <!-- Payment Methods Info -->
+      <div class="text-center mt-4" style="padding: 2rem; background: var(--bg-card); border-radius: 16px; max-width: 800px; margin: 3rem auto 0;">
+        <h4 style="margin-bottom: 1rem;">💳 支持的支付方式</h4>
+        <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 1.5rem; margin-top: 1rem;">
+          <span style="padding: 0.5rem 1rem; background: rgba(99, 102, 241, 0.1); border-radius: 8px;">🇨🇳 支付宝</span>
+          <span style="padding: 0.5rem 1rem; background: rgba(99, 102, 241, 0.1); border-radius: 8px;">💚 微信支付</span>
+          <span style="padding: 0.5rem 1rem; background: rgba(99, 102, 241, 0.1); border-radius: 8px;">💳 信用卡</span>
+          <span style="padding: 0.5rem 1rem; background: rgba(99, 102, 241, 0.1); border-radius: 8px;">🅿️ PayPal</span>
+          <span style="padding: 0.5rem 1rem; background: rgba(99, 102, 241, 0.1); border-radius: 8px;">🍎 Apple Pay</span>
+        </div>
+        <p style="color: var(--text-secondary); margin-top: 1rem; font-size: 0.9rem;">
+          自动根据您的地区显示人民币或美元价格
+        </p>
+      </div>
+
+      <!-- FAQ Section -->
+      <div class="mt-4">
+        <div class="section-title">
+          <h2 data-i18n="pricing.faq.title">常见问题</h2>
+          <p>关于定价，您可能想了解的信息</p>
+        </div>
+        <div style="max-width: 800px; margin: 0 auto;">
+          <div style="background: var(--bg-card); border-radius: 12px; padding: 1.5rem; margin-bottom: 1rem; border: 1px solid rgba(99, 102, 241, 0.1);">
+            <h4 style="margin-bottom: 0.5rem; color: var(--primary);">❓ <span data-i18n="pricing.faq.trial.q">试用期有多长？</span></h4>
+            <p style="color: var(--text-secondary);" data-i18n="pricing.faq.trial.a">专业版提供7天免费试用，企业版提供30天免费试用，让您充分体验各项功能。</p>
+          </div>
+          <div style="background: var(--bg-card); border-radius: 12px; padding: 1.5rem; margin-bottom: 1rem; border: 1px solid rgba(99, 102, 241, 0.1);">
+            <h4 style="margin-bottom: 0.5rem; color: var(--primary);">❓ <span data-i18n="pricing.faq.upgrade.q">如何升级或降级方案？</span></h4>
+            <p style="color: var(--text-secondary);" data-i18n="pricing.faq.upgrade.a">您可以随时在账户设置中升级或降级方案。升级立即生效，降级将在当前计费周期结束后生效。</p>
+          </div>
+          <div style="background: var(--bg-card); border-radius: 12px; padding: 1.5rem; margin-bottom: 1rem; border: 1px solid rgba(99, 102, 241, 0.1);">
+            <h4 style="margin-bottom: 0.5rem; color: var(--primary);">❓ <span data-i18n="pricing.faq.payment.q">接受哪些支付方式？</span></h4>
+            <p style="color: var(--text-secondary);" data-i18n="pricing.faq.payment.a">我们支持支付宝、微信支付、信用卡、PayPal等多种支付方式，满足全球用户需求。</p>
+          </div>
+          <div style="background: var(--bg-card); border-radius: 12px; padding: 1.5rem; margin-bottom: 1rem; border: 1px solid rgba(99, 102, 241, 0.1);">
+            <h4 style="margin-bottom: 0.5rem; color: var(--primary);">❓ <span data-i18n="pricing.faq.refund.q">是否有退款政策？</span></h4>
+            <p style="color: var(--text-secondary);" data-i18n="pricing.faq.refund.a">我们提供7天无理由退款保证。如果您对服务不满意，可以在购买后7天内申请全额退款。</p>
+          </div>
+          <div style="background: var(--bg-card); border-radius: 12px; padding: 1.5rem; border: 1px solid rgba(99, 102, 241, 0.1);">
+            <h4 style="margin-bottom: 0.5rem; color: var(--primary);">❓ <span data-i18n="pricing.faq.limit.q">API调用超出限额怎么办？</span></h4>
+            <p style="color: var(--text-secondary);" data-i18n="pricing.faq.limit.a">您可以购买额外的API调用包，或者升级到更高级的方案。我们也会在限额接近时提前通知您。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="text-center mt-4">
+        <div style="padding: 3rem; background: var(--bg-card); border-radius: 16px; max-width: 800px; margin: 0 auto; border: 1px solid rgba(99, 102, 241, 0.1);">
+          <h3 style="margin-bottom: 1rem;" data-i18n="pricing.customTitle">需要定制方案？</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 1.5rem;" data-i18n="pricing.customDesc">我们有专业团队为您量身定制最适合的解决方案</p>
+          <a href="contact.html" class="btn btn-primary" data-i18n="pricing.customBtn">联系商务洽谈</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>AIWork</h4>
+        <p style="color: var(--text-secondary);">专业的AI工具平台，让智能触手可及。</p>
+      </div>
+      <div class="footer-section">
+        <h4>快速链接</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="tools.html">AI工具</a></li>
+          <li><a href="pricing.html">定价</a></li>
+          <li><a href="about.html">关于我们</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>支持</h4>
+        <ul>
+          <li><a href="contact.html">帮助中心</a></li>
+          <li><a href="contact.html">联系我们</a></li>
+          <li><a href="#">使用条款</a></li>
+          <li><a href="#">隐私政策</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>联系我们</h4>
+        <ul>
+          <li>📧 contact@aiwork.com</li>
+          <li>🌍 全球支持</li>
+          <li>⏰ 7×24 在线</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 AIWork. All rights reserved. | 让AI服务于每一个人</p>
+    </div>
+  </footer>
+
+  <!-- Load Scripts -->
+  <script src="js/i18n.js"></script>
+  <script src="js/product-manager.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

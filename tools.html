@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AIWork - 探索我们精选的AI工具，提升工作效率">
+  <title>AI工具 | AIWork</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">AIWork</a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav.home">首页</a></li>
+        <li><a href="tools.html" class="active" data-i18n="nav.tools">AI工具</a></li>
+        <li><a href="pricing.html" data-i18n="nav.pricing">定价</a></li>
+        <li><a href="about.html" data-i18n="nav.about">关于我们</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">联系我们</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <select id="langSwitcher" class="lang-select">
+          <!-- Languages will be populated by JavaScript -->
+        </select>
+      </div>
+      <div class="mobile-menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1 data-i18n="tools.title">AI工具库</h1>
+      <p data-i18n="tools.subtitle">探索我们的精选AI工具，找到最适合您的解决方案</p>
+    </div>
+  </section>
+
+  <!-- Tools Section -->
+  <section class="tools">
+    <div class="container">
+      <!-- Filter Tags -->
+      <div class="filter-tags">
+        <button class="filter-tag active" data-category="all" data-i18n="tools.categories.all">全部</button>
+        <button class="filter-tag" data-category="image" data-i18n="tools.categories.image">图像生成</button>
+        <button class="filter-tag" data-category="text" data-i18n="tools.categories.text">文本处理</button>
+        <button class="filter-tag" data-category="data" data-i18n="tools.categories.data">数据分析</button>
+        <button class="filter-tag" data-category="audio" data-i18n="tools.categories.audio">语音处理</button>
+        <button class="filter-tag" data-category="video" data-i18n="tools.categories.video">视频制作</button>
+      </div>
+
+      <div class="tools-grid" id="productsContainer">
+        <!-- Tool 1: AI Painter -->
+        <div class="tool-card" data-product-id="ai-painter" data-category="image">
+          <div class="tool-image">🎨</div>
+          <div class="tool-content">
+            <span class="tool-tag">图像生成</span>
+            <h3>AI绘画大师 Pro</h3>
+            <p>基于Stable Diffusion XL最新技术，支持4K超清图像生成，精准控制画面构图和风格。</p>
+            <ul style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1rem; padding-left: 1rem;">
+              <li>✓ 4K超清输出</li>
+              <li>✓ 100+预设风格</li>
+              <li>✓ 中文提示词优化</li>
+            </ul>
+            <div class="tool-footer">
+              <span class="tool-price" data-price="14">$14</span>
+              <button class="tool-btn" onclick="openProductModal('ai-painter')">查看详情</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 2: Writing Assistant -->
+        <div class="tool-card" data-product-id="writing-assistant" data-category="text">
+          <div class="tool-image">📝</div>
+          <div class="tool-content">
+            <span class="tool-tag">文本处理</span>
+            <h3>智能写作助手</h3>
+            <p>强大的自然语言处理引擎，支持文章创作、翻译、摘要等多种文本任务。</p>
+            <ul style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1rem; padding-left: 1rem;">
+              <li>✓ 多语言支持</li>
+              <li>✓ 专业领域适配</li>
+              <li>✓ 语气风格调节</li>
+            </ul>
+            <div class="tool-footer">
+              <span class="tool-price" data-price="11">$11</span>
+              <button class="tool-btn" onclick="openProductModal('writing-assistant')">查看详情</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 3: Data Expert -->
+        <div class="tool-card" data-product-id="data-expert" data-category="data">
+          <div class="tool-image">📊</div>
+          <div class="tool-content">
+            <span class="tool-tag">数据分析</span>
+            <h3>数据洞察专家</h3>
+            <p>AI驱动的数据分析平台，智能识别数据模式，自动生成可视化报表。</p>
+            <ul style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1rem; padding-left: 1rem;">
+              <li>✓ 拖拽式操作</li>
+              <li>✓ 实时数据同步</li>
+              <li>✓ 50+图表模板</li>
+            </ul>
+            <div class="tool-footer">
+              <span class="tool-price" data-price="21">$21</span>
+              <button class="tool-btn" onclick="openProductModal('data-expert')">查看详情</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 4: Voice Master -->
+        <div class="tool-card" data-product-id="voice-master" data-category="audio">
+          <div class="tool-image">🎙️</div>
+          <div class="tool-content">
+            <span class="tool-tag">语音处理</span>
+            <h3>语音合成大师</h3>
+            <p>逼真的语音合成技术，支持多种音色和语言，适用于配音、有声读物等场景。</p>
+            <ul style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1rem; padding-left: 1rem;">
+              <li>✓ 200+音色选择</li>
+              <li>✓ 情感语调调节</li>
+              <li>✓ 批量音频生成</li>
+            </ul>
+            <div class="tool-footer">
+              <span class="tool-price" data-price="12">$12</span>
+              <button class="tool-btn" onclick="openProductModal('voice-master')">查看详情</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 5: Video Editor -->
+        <div class="tool-card" data-product-id="video-editor" data-category="video">
+          <div class="tool-image">🎬</div>
+          <div class="tool-content">
+            <span class="tool-tag">视频制作</span>
+            <h3>AI视频剪辑师</h3>
+            <p>智能视频剪辑平台，自动识别精彩片段，一键生成精彩短视频。</p>
+            <ul style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1rem; padding-left: 1rem;">
+              <li>✓ 自动剪辑</li>
+              <li>✓ 字幕生成</li>
+              <li>✓ 特效添加</li>
+            </ul>
+            <div class="tool-footer">
+              <span class="tool-price" data-price="18">$18</span>
+              <button class="tool-btn" onclick="openProductModal('video-editor')">查看详情</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 6: Image Enhancer -->
+        <div class="tool-card" data-product-id="image-enhancer" data-category="image">
+          <div class="tool-image">🔍</div>
+          <div class="tool-content">
+            <span class="tool-tag">图像生成</span>
+            <h3>图像修复增强器</h3>
+            <p>AI图像修复和增强工具，一键提升图片质量，修复老照片。</p>
+            <ul style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1rem; padding-left: 1rem;">
+              <li>✓ 4倍无损放大</li>
+              <li>✓ 智能降噪</li>
+              <li>✓ 老照片修复</li>
+            </ul>
+            <div class="tool-footer">
+              <span class="tool-price" data-price="8">$8</span>
+              <button class="tool-btn" onclick="openProductModal('image-enhancer')">查看详情</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 7: Chatbot -->
+        <div class="tool-card" data-product-id="chatbot" data-category="text">
+          <div class="tool-image">🤖</div>
+          <div class="tool-content">
+            <span class="tool-tag">文本处理</span>
+            <h3>智能客服机器人</h3>
+            <p>企业级智能客服解决方案，支持多渠道接入，7×24小时在线服务。</p>
+            <ul style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1rem; padding-left: 1rem;">
+              <li>✓ 多平台接入</li>
+              <li>✓ 知识库管理</li>
+              <li>✓ 人工无缝切换</li>
+            </ul>
+            <div class="tool-footer">
+              <span class="tool-price" data-price="28">$28</span>
+              <button class="tool-btn" onclick="openProductModal('chatbot')">查看详情</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 8: PDF Assistant -->
+        <div class="tool-card" data-product-id="pdf-assistant" data-category="text">
+          <div class="tool-image">📄</div>
+          <div class="tool-content">
+            <span class="tool-tag">文本处理</span>
+            <h3>PDF文档助手</h3>
+            <p>智能PDF处理工具，支持文档解析、内容问答、摘要生成。</p>
+            <ul style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1rem; padding-left: 1rem;">
+              <li>✓ 精准解析</li>
+              <li>✓ 多语言支持</li>
+              <li>✓ 批量处理</li>
+            </ul>
+            <div class="tool-footer">
+              <span class="tool-price" data-price="10">$10</span>
+              <button class="tool-btn" onclick="openProductModal('pdf-assistant')">查看详情</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool 9: Market Predictor -->
+        <div class="tool-card" data-product-id="market-predictor" data-category="data">
+          <div class="tool-image">🎯</div>
+          <div class="tool-content">
+            <span class="tool-tag">数据分析</span>
+            <h3>市场预测大师</h3>
+            <p>基于机器学习的趋势预测工具，辅助商业决策。</p>
+            <ul style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 1rem; padding-left: 1rem;">
+              <li>✓ 多维度分析</li>
+              <li>✓ 实时预测</li>
+              <li>✓ 自定义模型</li>
+            </ul>
+            <div class="tool-footer">
+              <span class="tool-price" data-price="42">$42</span>
+              <button class="tool-btn" onclick="openProductModal('market-predictor')">查看详情</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- More Tools Coming Soon -->
+      <div class="text-center mt-4">
+        <div style="padding: 3rem; background: var(--bg-card); border-radius: 16px; border: 1px dashed var(--primary);">
+          <h3 style="margin-bottom: 1rem;">🌟 <span data-i18n="common.comingSoon">更多工具即将上线</span></h3>
+          <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">我们正在开发更多创新AI工具，敬请期待！</p>
+          <a href="contact.html" class="btn btn-primary" data-i18n="common.subscribe">订阅更新通知</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>AIWork</h4>
+        <p style="color: var(--text-secondary);">专业的AI工具平台，让智能触手可及。</p>
+      </div>
+      <div class="footer-section">
+        <h4>快速链接</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="tools.html">AI工具</a></li>
+          <li><a href="pricing.html">定价</a></li>
+          <li><a href="about.html">关于我们</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>支持</h4>
+        <ul>
+          <li><a href="contact.html">帮助中心</a></li>
+          <li><a href="contact.html">联系我们</a></li>
+          <li><a href="#">使用条款</a></li>
+          <li><a href="#">隐私政策</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>联系我们</h4>
+        <ul>
+          <li>📧 contact@aiwork.com</li>
+          <li>🌍 全球支持</li>
+          <li>⏰ 7×24 在线</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 AIWork. All rights reserved. | 让AI服务于每一个人</p>
+    </div>
+  </footer>
+
+  <!-- Load Scripts -->
+  <script src="js/i18n.js"></script>
+  <script src="js/product-manager.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

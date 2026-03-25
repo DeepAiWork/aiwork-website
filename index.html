@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AIWork - 专业的AI工具平台，提供高质量AI工具下载服务">
+  <meta name="keywords" content="AI工具, 人工智能, AI软件, 机器学习, 深度学习">
+  <meta property="og:title" content="AIWork - AI工具平台">
+  <meta property="og:description" content="探索、下载优质AI工具，提升您的工作效率">
+  <meta property="og:type" content="website">
+  <title>AIWork - AI工具平台 | 探索智能未来</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">AIWork</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active" data-i18n="nav.home">首页</a></li>
+        <li><a href="tools.html" data-i18n="nav.tools">AI工具</a></li>
+        <li><a href="pricing.html" data-i18n="nav.pricing">定价</a></li>
+        <li><a href="about.html" data-i18n="nav.about">关于我们</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">联系我们</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <select id="langSwitcher" class="lang-select">
+          <!-- Languages will be populated by JavaScript -->
+        </select>
+      </div>
+      <div class="mobile-menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 data-i18n="hero.title">释放AI的无限潜能</h1>
+      <p data-i18n="hero.subtitle">AIWork汇聚顶尖AI工具，让创新触手可及。无论是图像生成、文本处理还是数据分析，我们为您提供一站式解决方案。</p>
+      <div class="hero-buttons">
+        <a href="tools.html" class="btn btn-primary">
+          <span>🚀</span> <span data-i18n="hero.exploreBtn">探索工具</span>
+        </a>
+        <a href="pricing.html" class="btn btn-secondary">
+          <span>💎</span> <span data-i18n="hero.pricingBtn">查看定价</span>
+        </a>
+      </div>
+      <div class="stats">
+        <div class="stat-item">
+          <div class="stat-number">50+</div>
+          <div class="stat-label" data-i18n="hero.stats.tools">精选AI工具</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">10K+</div>
+          <div class="stat-label" data-i18n="hero.stats.users">活跃用户</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">99.9%</div>
+          <div class="stat-label" data-i18n="hero.stats.uptime">服务可用性</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="container">
+      <div class="section-title">
+        <h2 data-i18n="features.title">为什么选择AIWork？</h2>
+        <p data-i18n="features.subtitle">我们致力于为您提供最优质、最可靠的AI工具和服务</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3 data-i18n="features.items.efficient.title">高效便捷</h3>
+          <p data-i18n="features.items.efficient.desc">一键下载，即刻使用。无需复杂配置，快速将AI能力融入您的工作流程。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3 data-i18n="features.items.secure.title">安全可靠</h3>
+          <p data-i18n="features.items.secure.desc">所有工具经过严格测试和验证，确保安全性和稳定性，保护您的数据隐私。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔄</div>
+          <h3 data-i18n="features.items.update.title">持续更新</h3>
+          <p data-i18n="features.items.update.desc">我们不断更新和优化工具，引入最新AI技术，让您始终站在科技前沿。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💰</div>
+          <h3 data-i18n="features.items.pricing.title">灵活定价</h3>
+          <p data-i18n="features.items.pricing.desc">多种订阅方案，满足不同需求。无论是个人用户还是企业团队，都能找到适合的选择。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌍</div>
+          <h3 data-i18n="features.items.global.title">全球访问</h3>
+          <p data-i18n="features.items.global.desc">基于全球CDN加速，无论您身在何处，都能享受流畅快速的访问体验。</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💬</div>
+          <h3 data-i18n="features.items.support.title">专业支持</h3>
+          <p data-i18n="features.items.support.desc">7×24小时技术支持，有问必答。我们的专业团队随时为您提供帮助。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Tools Section -->
+  <section class="tools">
+    <div class="container">
+      <div class="section-title">
+        <h2 data-i18n="tools.title">热门AI工具</h2>
+        <p data-i18n="tools.subtitle">精选最受欢迎的AI工具，助力您的业务增长</p>
+      </div>
+      <div class="tools-grid" id="productsContainer">
+        <!-- Products will be rendered by JavaScript -->
+        <div class="tool-card" data-product-id="ai-painter" data-category="image">
+          <div class="tool-image">🎨</div>
+          <div class="tool-content">
+            <span class="tool-tag" data-i18n="tools.categories.image">图像生成</span>
+            <h3>AI绘画大师 Pro</h3>
+            <p>基于最新Stable Diffusion技术，一键生成精美艺术作品。</p>
+            <div class="tool-footer">
+              <span class="tool-price" data-price="14">$14</span>
+              <button class="tool-btn" onclick="openProductModal('ai-painter')">了解更多</button>
+            </div>
+          </div>
+        </div>
+        <div class="tool-card" data-product-id="writing-assistant" data-category="text">
+          <div class="tool-image">📝</div>
+          <div class="tool-content">
+            <span class="tool-tag" data-i18n="tools.categories.text">文本处理</span>
+            <h3>智能写作助手</h3>
+            <p>强大的自然语言处理能力，助您轻松完成各类文案创作。</p>
+            <div class="tool-footer">
+              <span class="tool-price" data-price="11">$11</span>
+              <button class="tool-btn" onclick="openProductModal('writing-assistant')">了解更多</button>
+            </div>
+          </div>
+        </div>
+        <div class="tool-card" data-product-id="data-expert" data-category="data">
+          <div class="tool-image">📊</div>
+          <div class="tool-content">
+            <span class="tool-tag" data-i18n="tools.categories.data">数据分析</span>
+            <h3>数据洞察专家</h3>
+            <p>AI驱动的数据分析平台，快速发现数据中的关键洞察。</p>
+            <div class="tool-footer">
+              <span class="tool-price" data-price="21">$21</span>
+              <button class="tool-btn" onclick="openProductModal('data-expert')">了解更多</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <a href="tools.html" class="btn btn-primary" data-i18n="tools.viewAll">查看全部工具</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="features" style="background: linear-gradient(180deg, #1e1b4b 0%, var(--bg-dark) 100%);">
+    <div class="container">
+      <div class="about-content">
+        <h2 data-i18n="demo.title">准备好开始了吗？</h2>
+        <p data-i18n="demo.desc">加入AIWork，体验前沿AI技术的强大力量。无论您是个人开发者还是企业用户，我们都能满足您的需求。</p>
+        <div class="hero-buttons">
+          <a href="contact.html" class="btn btn-primary" data-i18n="demo.trial">免费试用</a>
+          <a href="pricing.html" class="btn btn-secondary" data-i18n="demo.plans">查看方案</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>AIWork</h4>
+        <p style="color: var(--text-secondary);" data-i18n="footer.description">专业的AI工具平台，让智能触手可及。</p>
+      </div>
+      <div class="footer-section">
+        <h4 data-i18n="footer.quickLinks">快速链接</h4>
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">首页</a></li>
+          <li><a href="tools.html" data-i18n="nav.tools">AI工具</a></li>
+          <li><a href="pricing.html" data-i18n="nav.pricing">定价</a></li>
+          <li><a href="about.html" data-i18n="nav.about">关于我们</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4 data-i18n="footer.support">支持</h4>
+        <ul>
+          <li><a href="contact.html">帮助中心</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">联系我们</a></li>
+          <li><a href="#">使用条款</a></li>
+          <li><a href="#">隐私政策</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4 data-i18n="footer.contact">联系我们</h4>
+        <ul>
+          <li>📧 contact@aiwork.com</li>
+          <li>🌍 全球支持</li>
+          <li>⏰ 7×24 在线</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 AIWork. All rights reserved. | <span data-i18n="footer.copyright">让AI服务于每一个人</span></p>
+    </div>
+  </footer>
+
+  <!-- Load Scripts -->
+  <script src="js/i18n.js"></script>
+  <script src="js/product-manager.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

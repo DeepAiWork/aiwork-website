@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AIWork - 联系我们，获取支持或商务合作">
+  <title>联系我们 | AIWork</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">AIWork</a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav.home">首页</a></li>
+        <li><a href="tools.html" data-i18n="nav.tools">AI工具</a></li>
+        <li><a href="pricing.html" data-i18n="nav.pricing">定价</a></li>
+        <li><a href="about.html" data-i18n="nav.about">关于我们</a></li>
+        <li><a href="contact.html" class="active" data-i18n="nav.contact">联系我们</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <select id="langSwitcher" class="lang-select">
+          <!-- Languages will be populated by JavaScript -->
+        </select>
+      </div>
+      <div class="mobile-menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1 data-i18n="contact.title">联系我们</h1>
+      <p data-i18n="contact.subtitle">有问题或建议？我们随时为您服务</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <div class="container">
+      <div class="contact-container">
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name" data-i18n="contact.form.name">您的姓名 *</label>
+            <input type="text" id="name" name="name" required placeholder="请输入您的姓名">
+          </div>
+          <div class="form-group">
+            <label for="email" data-i18n="contact.form.email">电子邮箱 *</label>
+            <input type="email" id="email" name="email" required placeholder="请输入您的邮箱地址">
+          </div>
+          <div class="form-group">
+            <label for="subject" data-i18n="contact.form.subject">咨询主题 *</label>
+            <input type="text" id="subject" name="subject" required placeholder="请输入咨询主题">
+          </div>
+          <div class="form-group">
+            <label for="type" data-i18n="contact.form.type">咨询类型 *</label>
+            <select id="type" name="type" required style="width: 100%; padding: 0.875rem; background: var(--bg-dark); border: 1px solid rgba(99, 102, 241, 0.2); border-radius: 8px; color: var(--text-primary); font-size: 1rem;">
+              <option value="" data-i18n="contact.form.typeOptions.default">请选择咨询类型</option>
+              <option value="general" data-i18n="contact.form.typeOptions.general">常规咨询</option>
+              <option value="technical" data-i18n="contact.form.typeOptions.technical">技术支持</option>
+              <option value="business" data-i18n="contact.form.typeOptions.business">商务合作</option>
+              <option value="feedback" data-i18n="contact.form.typeOptions.feedback">产品反馈</option>
+              <option value="other" data-i18n="contact.form.typeOptions.other">其他</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message" data-i18n="contact.form.message">您的留言 *</label>
+            <textarea id="message" name="message" required placeholder="请详细描述您的问题或建议..."></textarea>
+          </div>
+          <button type="submit" class="submit-btn" data-i18n="contact.form.submit">提交咨询</button>
+        </form>
+
+        <!-- Success Message (Hidden by default) -->
+        <div id="successMessage" style="display: none; background: var(--bg-card); padding: 2rem; border-radius: 16px; text-align: center; border: 1px solid var(--secondary);">
+          <div style="font-size: 3rem; margin-bottom: 1rem;">✅</div>
+          <h3 style="margin-bottom: 0.5rem;" data-i18n="contact.success.title">提交成功！</h3>
+          <p style="color: var(--text-secondary);" data-i18n="contact.success.message">感谢您的留言，我们将在24小时内回复您。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Info -->
+  <section class="features">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card" style="text-align: center;">
+          <div class="feature-icon">📧</div>
+          <h3 data-i18n="contact.info.email.title">电子邮件</h3>
+          <p>contact@aiwork.com</p>
+          <p style="color: var(--text-secondary); margin-top: 0.5rem;" data-i18n="contact.info.email.note">工作日24小时内回复</p>
+        </div>
+        <div class="feature-card" style="text-align: center;">
+          <div class="feature-icon">💬</div>
+          <h3 data-i18n="contact.info.chat.title">在线客服</h3>
+          <p data-i18n="contact.info.chat.desc">点击右下角聊天图标</p>
+          <p style="color: var(--text-secondary); margin-top: 0.5rem;" data-i18n="contact.info.chat.note">7×24小时即时响应</p>
+        </div>
+        <div class="feature-card" style="text-align: center;">
+          <div class="feature-icon">🌍</div>
+          <h3 data-i18n="contact.info.global.title">全球支持</h3>
+          <p data-i18n="contact.info.global.desc">支持中英日韩等多语言</p>
+          <p style="color: var(--text-secondary); margin-top: 0.5rem;" data-i18n="contact.info.global.note">覆盖100+国家和地区</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Preview -->
+  <section class="features" style="background: linear-gradient(180deg, #1e1b4b 0%, var(--bg-dark) 100%);">
+    <div class="container">
+      <div class="section-title">
+        <h2 data-i18n="contact.faq.title">快速解答</h2>
+        <p data-i18n="contact.faq.subtitle">一些常见问题的快速答案</p>
+      </div>
+      <div style="max-width: 800px; margin: 0 auto;">
+        <div style="background: var(--bg-card); border-radius: 12px; padding: 1.5rem; margin-bottom: 1rem; border: 1px solid rgba(99, 102, 241, 0.1); cursor: pointer;" onclick="toggleAnswer(1)">
+          <h4 style="margin-bottom: 0.5rem; color: var(--primary); display: flex; justify-content: space-between; align-items: center;">
+            <span>❓ <span data-i18n="contact.faq.questions.buy.q">如何购买AI工具？</span></span>
+            <span id="arrow1">▼</span>
+          </h4>
+          <p id="answer1" style="color: var(--text-secondary); display: none;" data-i18n="contact.faq.questions.buy.a">您可以在工具页面选择心仪的工具，然后通过定价页面选择适合您的订阅方案完成购买。我们支持支付宝、微信支付、信用卡等多种支付方式。</p>
+        </div>
+        <div style="background: var(--bg-card); border-radius: 12px; padding: 1.5rem; margin-bottom: 1rem; border: 1px solid rgba(99, 102, 241, 0.1); cursor: pointer;" onclick="toggleAnswer(2)">
+          <h4 style="margin-bottom: 0.5rem; color: var(--primary); display: flex; justify-content: space-between; align-items: center;">
+            <span>❓ <span data-i18n="contact.faq.questions.limit.q">工具使用有数量限制吗？</span></span>
+            <span id="arrow2">▼</span>
+          </h4>
+          <p id="answer2" style="color: var(--text-secondary); display: none;" data-i18n="contact.faq.questions.limit.a">不同方案有不同的使用额度。免费版每月100次API调用，专业版每月10,000次，企业版无限使用。您可以随时升级方案以获得更多额度。</p>
+        </div>
+        <div style="background: var(--bg-card); border-radius: 12px; padding: 1.5rem; margin-bottom: 1rem; border: 1px solid rgba(99, 102, 241, 0.1); cursor: pointer;" onclick="toggleAnswer(3)">
+          <h4 style="margin-bottom: 0.5rem; color: var(--primary); display: flex; justify-content: space-between; align-items: center;">
+            <span>❓ <span data-i18n="contact.faq.questions.tech.q">如何获取技术支持？</span></span>
+            <span id="arrow3">▼</span>
+          </h4>
+          <p id="answer3" style="color: var(--text-secondary); display: none;" data-i18n="contact.faq.questions.tech.a">专业版用户享有优先客服支持，企业版用户享有7×24专属技术支持。您可以通过邮件、在线客服或工单系统联系我们。</p>
+        </div>
+        <div style="background: var(--bg-card); border-radius: 12px; padding: 1.5rem; border: 1px solid rgba(99, 102, 241, 0.1); cursor: pointer;" onclick="toggleAnswer(4)">
+          <h4 style="margin-bottom: 0.5rem; color: var(--primary); display: flex; justify-content: space-between; align-items: center;">
+            <span>❓ <span data-i18n="contact.faq.questions.custom.q">可以定制开发吗？</span></span>
+            <span id="arrow4">▼</span>
+          </h4>
+          <p id="answer4" style="color: var(--text-secondary); display: none;" data-i18n="contact.faq.questions.custom.a">当然可以！我们提供定制化开发服务，可以根据您的特定需求开发专属AI工具。请联系我们的商务团队获取详细方案。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>AIWork</h4>
+        <p style="color: var(--text-secondary);">专业的AI工具平台，让智能触手可及。</p>
+      </div>
+      <div class="footer-section">
+        <h4>快速链接</h4>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="tools.html">AI工具</a></li>
+          <li><a href="pricing.html">定价</a></li>
+          <li><a href="about.html">关于我们</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>支持</h4>
+        <ul>
+          <li><a href="contact.html">帮助中心</a></li>
+          <li><a href="contact.html">联系我们</a></li>
+          <li><a href="#">使用条款</a></li>
+          <li><a href="#">隐私政策</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>联系我们</h4>
+        <ul>
+          <li>📧 contact@aiwork.com</li>
+          <li>🌍 全球支持</li>
+          <li>⏰ 7×24 在线</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 AIWork. All rights reserved. | 让AI服务于每一个人</p>
+    </div>
+  </footer>
+
+  <!-- Load Scripts -->
+  <script src="js/i18n.js"></script>
+  <script src="js/product-manager.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
